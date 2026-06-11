@@ -1,0 +1,171 @@
+/* Navbar */
+.navbar-custom{
+    background-color: #2D598B;
+    height: 58px;
+    padding: 0 15px;
+}
+
+.menu-btn{
+    color: white;
+    font-size: 2rem;
+    border: none;
+    padding: 0;
+}
+
+.menu-btn:hover{
+    color: white;
+}
+
+.navbar-title{
+    color: white;
+    font-size: 1.1rem;
+    margin-left: 20px;
+}
+
+.navbar-title:hover{
+    color: white;
+}
+
+.search-container{
+    position: relative;
+    width: 350px;
+}
+
+.search-input{
+    border-radius: 12px;
+    padding-left: 42px;
+    height: 38px;
+    border: none;
+}
+
+.search-input:focus{
+    box-shadow: none;
+}
+
+.search-icon{
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: gray;
+    font-size: 20px;
+    z-index: 10;
+}
+
+.username{
+    color: white;
+    margin-right: 15px;
+    font-size: 15px;
+}
+
+.user-icon{
+    width: 42px;
+    height: 42px;
+    background: #d9d9d9;
+    border-radius: 4px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.user-icon i{
+    color: #f1f1f1;
+    font-size: 28px;
+}
+
+/* Contenedor principal */
+.main-content {
+    padding: 30px;
+}
+
+/* Gráfico */
+.chart-card {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    padding: 25px;
+    border: 1px solid #e9ecef;
+}
+
+/* Esto era para el gráfico */
+
+/* .donut-chart {
+    position: relative;
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.donut-chart::before {
+    content: "";
+    position: absolute;
+    width: 104px;
+    height: 104px;
+    background: white;
+    border-radius: 50%;
+}
+     */
+
+.chart-text {
+    position: relative;
+    text-align: center;
+    line-height: 1.2;
+}
+
+.small-text {
+    font-size: 12px; 
+    font-weight: 500;
+}
+
+.legend-text {
+    font-size: 13px;
+}
+
+.dot {
+    width: 15px; 
+    height: 15px; 
+    border-radius: 50%;
+}
+
+.dot-blue { background-color: var(--primary-blue); }
+.dot-yellow { background-color: var(--accent-yellow); }
+
+/* Tarjetas de usuarios */
+.user-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    border: 1px solid #e9ecef;
+    padding: 15px;
+}
+
+.user-avatar {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #ddd;
+}
+
+.user-name {
+    color: #24609c;
+    font-weight: 500;
+    margin-bottom: 2px;
+    font-size: 16px;
+}
+
+.user-role {
+    font-size: 13px;
+    font-weight: 500;
+    color: #444;
+    margin-bottom: 5px;
+}
+
+.user-details {
+    font-size: 12px;
+    line-height: 1.4;
+}
