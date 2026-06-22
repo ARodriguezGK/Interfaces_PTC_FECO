@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CRUD Empleados</title>
+
+<style>
+body{
+    background:#dbeeff;
+    font-family: Arial;
+    margin:20px;
+}
+
+h1{
+    background:blue;
+    color:white;
+    padding:8px;
+    text-align:center;
+}
+
+.contenedor{
+    background:white;
+    border:3px solid yellow;
+    padding:15px;
+}
+
+input{
+    width:250px;
+    margin:3px;
+    padding:4px;
+    border:2px solid blue;
+}
+
+button{
+    margin:5px;
+    padding:6px 10px;
+    border:none;
+    cursor:pointer;
+}
+
+.guardar{
+    background:blue;
+    color:white;
+}
+
+.editar{
+    background:yellow;
+    color:black;
+}
+
+.eliminar{
+    background:#003366;
+    color:white;
+}
+
+.buscar{
+    background:#ffff99;
+}
+
+table{
+    width:100%;
+    margin-top:20px;
+    border-collapse:collapse;
+}
+
+th{
+    background:blue;
+    color:white;
+    padding:5px;
+}
+
+td{
+    border:1px solid #999;
+    padding:5px;
+    text-align:center;
+}
+
+tr:nth-child(even){
+    background:#ffffcc;
+}
+
+.footer{
+    margin-top:20px;
+    background:#0044aa;
+    color:white;
+    text-align:center;
+    padding:4px;
+    font-size:12px;
+}
+</style>
+</head>
+<body>
+
+<h1>Sistema de Empleados</h1>
+
+<div class="contenedor">
+
+    <h3>Registro de Empleados</h3>
+
+    <input type="text" placeholder="Nombre">
+    <input type="text" placeholder="Apellido">
+    <input type="text" placeholder="Cargo">
+    <input type="number" placeholder="Edad">
+
+    <br>
+
+    <button class="guardar">Guardar</button>
+    <button class="editar">Editar</button>
+    <button class="eliminar">Eliminar</button>
+
+    <hr>
+
+    <input type="text" placeholder="Buscar empleado">
+    <button class="buscar">Buscar</button>
+
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Cargo</th>
+            <th>Edad</th>
+            <th>Acciones</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Juan Pérez</td>
+            <td>Contador</td>
+            <td>34</td>
+            <td>
+                <button class="editar">Editar</button>
+                <button class="eliminar">Eliminar</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>María López</td>
+            <td>Gerente</td>
+            <td>41</td>
+            <td>
+                <button class="editar">Editar</button>
+                <button class="eliminar">Eliminar</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Carlos Ruiz</td>
+            <td>Soporte</td>
+            <td>27</td>
+            <td>
+                <button class="editar">Editar</button>
+                <button class="eliminar">Eliminar</button>
+            </td>
+        </tr>
+    </table>
+
+</div>
+
+
+</body>
+</html>
